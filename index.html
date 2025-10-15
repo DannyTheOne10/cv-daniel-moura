@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Daniel Moura - Product Designer</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background-color: #f4f4f4;
+      color: #333;
+    }
+    header {
+      background-color: #2c3e50;
+      color: white;
+      padding: 2rem;
+      text-align: center;
+    }
+    section {
+      padding: 2rem;
+      max-width: 900px;
+      margin: auto;
+    }
+    h2 {
+      color: #2c3e50;
+      border-bottom: 2px solid #ccc;
+      padding-bottom: 0.5rem;
+    }
+    ul {
+      list-style: none;
+      padding-left: 0;
+    }
+    li {
+      margin-bottom: 0.5rem;
+    }
+    .lang-toggle {
+      text-align: center;
+      margin: 1rem;
+    }
+    .lang-toggle button {
+      padding: 0.5rem 1rem;
+      margin: 0 0.5rem;
+      cursor: pointer;
+    }
+    .pt, .en {
+      display: none;
+    }
+    .active {
+      display: block;
+    }
+  </style>
+  <script>
+    function toggleLang(lang) {
+      document.querySelector('.pt').classList.remove('active');
+      document.querySelector('.en').classList.remove('active');
+      document.querySelector('.' + lang).classList.add('active');
+    }
+    window.onload = () => toggleLang('pt');
+  </script>
+</head>
+<body>
+  <header>
+    <h1>Daniel Moura</h1>
+    <p>Product Designer</p>
+  </header>
+
+  <div class="lang-toggle">
+    <button onclick="toggleLang('pt')">🇵🇹 Português</button>
+    <button onclick="toggleLang('en')">🇬🇧 English</button>
+  </div>
+
+  <!-- Portuguese Version -->
+  <section class="pt">
+    <h2>📞 Contactos</h2>
+    <ul>
+      <li><strong>Email:</strong> daniel.mac.moura@gmail.com</li>
+      <li><strong>Telefone:</strong> (+351) 912994849</li>
+      <li><strong>Morada:</strong> Rua do Monte, 4630-392 Marco de Canaveses</li>
+    </ul>
+
+    <h2>🎯 Objetivo</h2>
+    <p>Atento a novas oportunidades para crescer a nível pessoal e profissional.</p>
+
+    <h2>🛠️ Competências</h2>
+    <ul>
+      <li>Boa comunicação e organização</li>
+      <li>Trabalho em equipa e motivação</li>
+      <li>Proativo e responsável</li>
+      <li>Resolução de problemas</li>
+      <li>Criatividade</li>
+    </ul>
+
+    <h2>💻 Competências Técnicas</h2>
+    <ul>
+      <li>CATIA V5, SolidWorks, Workxplore, DraftSight</li>
+      <li>Microsoft Office, Sony Vegas</li>
+    </ul>
+
+    <h2>🌍 Línguas</h2>
+    <ul>
+      <li>Português: Fluente</li>
+      <li>Inglês: Avançado</li>
+      <li>Espanhol: Iniciante</li>
+    </ul>
+
+    <h2>💼 Experiência Profissional</h2>
+    <p><strong>Product Designer</strong> — GMD Eurocast Aveiro (Set 2024 - Presente)</p>
+    <ul>
+      <li>Fabrico de ferramentas com CATIA V5</li>
+      <li>Análise e desenvolvimento de mais de 100 peças</li>
+      <li>Engenharia reversa e modificação de desenhos 2D</li>
+      <li>Colaboração com equipas para resolver problemas de design</li>
+    </ul>
+
+    <p><strong>Product Designer</strong> — Standex Mold-tech (Fev 2015 - Set 2024)</p>
+    <ul>
+      <li>Desenho de moldes de níquel com CATIA V5</li>
+      <li>Acompanhamento de processos de fresagem e injeção</li>
+      <li>Relatórios dimensionais e comerciais</li>
+    </ul>
+
+    <h2>🎓 Formação Académica</h2>
+    <ul>
+      <li><strong>Técnico de Projeto Aeronáutico</strong> — CINFU / CEIA (2013 - 2014)</li>
+      <li><strong>Estágio</strong> — CEIIA (Jul 2014 - Ago 2014)</li>
+      <li><strong>Engenharia de Redes e Sistemas Informáticos</strong> — Frequência (2005 - 2009)</li>
+    </ul>
+
+    <h2>📜 Certificações</h2>
+    <ul>
+      <li>Certificado de Tolerâncias Geométricas — válido até 17/05/2030</li>
+    </ul>
+  </section>
+
+  <!-- English Version -->
+  <section class="en">
+    <h2>📞 Contacts</h2>
+    <ul>
+      <li><strong>Email:</strong> daniel.mac.moura@gmail.com</li>
+      <li><strong>Phone:</strong> (+351) 912994849</li>
+      <li><strong>Address:</strong> Rua do Monte, 4630-392 Marco de Canaveses</li>
+    </ul>
+
+    <h2>🎯 Objective</h2>
+    <p>Open to new opportunities to grow personally and professionally.</p>
+
+    <h2>🛠️ Skills</h2>
+    <ul>
+      <li>Good communication and organization</li>
+      <li>Teamwork and motivation</li>
+      <li>Proactive and responsible</li>
+      <li>Problem-solving</li>
+      <li>Creativity</li>
+    </ul>
+
+    <h2>💻 Technical Skills</h2>
+    <ul>
+      <li>CATIA V5, SolidWorks, Workxplore, DraftSight</li>
+      <li>Microsoft Office, Sony Vegas</li>
+    </ul>
+
+    <h2>🌍 Languages</h2>
+    <ul>
+      <li>Portuguese: Fluent</li>
+      <li>English: Advanced</li>
+      <li>Spanish: Beginner</li>
+    </ul>
+
+    <h2>💼 Professional Experience</h2>
+    <p><strong>Product Designer</strong> — GMD Eurocast Aveiro (Sep 2024 - Present)</p>
+    <ul>
+      <li>Tool making using CATIA V5</li>
+      <li>Analysis and development of over 100 parts</li>
+      <li>Reverse engineering and 2D drawing modifications</li>
+      <li>Team collaboration to solve design problems</li>
+    </ul>
+
+    <p><strong>Product Designer</strong> — Standex Mold-tech (Feb 2015 - Sep 2024)</p>
+    <ul>
+      <li>Nickel mold design using CATIA V5</li>
+      <li>Follow-up of milling and injection processes</li>
+      <li>Dimensional and commercial reports</li>
+    </ul>
+
+    <h2>🎓 Academic Education</h2>
+    <ul>
+      <li><strong>Aeronautical Project Technician</strong> — CINFU / CEIA (2013 - 2014)</li>
+      <li><strong>Internship</strong> — CEIIA (Jul 2014 - Aug 2014)</li>
+      <li><strong>Network Engineering and Computer Systems</strong> — Attended (2005 - 2009)</li>
+    </ul>
+
+    <h2>📜 Certifications</h2>
+    <ul>
+      <li>Geometrical Tolerancing Certificate — valid until 17/05/2030</li>
+    </ul>
+  </section>
+</body>
+</html>
